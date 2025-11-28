@@ -1,0 +1,36 @@
+{
+  "post": {
+    "spec": {
+      "title": "未命名文章",
+      "slug": "wei-ming-ming-wen-zhang-G1eCuAFM",
+      "template": "",
+      "cover": "",
+      "deleted": false,
+      "publish": false,
+      "pinned": false,
+      "allowComment": true,
+      "visible": "PUBLIC",
+      "priority": 0,
+      "excerpt": {
+        "autoGenerate": true,
+        "raw": ""
+      },
+      "categories": [],
+      "tags": [],
+      "htmlMetas": []
+    },
+    "apiVersion": "content.halo.run/v1alpha1",
+    "kind": "Post",
+    "metadata": {
+      "name": "6e70d902-79d2-4682-841f-e3d4c1d663e9",
+      "annotations": {
+        "content.halo.run/preferred-editor": "stackedit"
+      }
+    }
+  },
+  "content": {
+    "raw": "",
+    "content": "",
+    "rawType": "markdown"
+  }
+}
