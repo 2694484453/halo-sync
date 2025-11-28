@@ -5,7 +5,7 @@
         "haloId": "ddb2c17c-bb4e-454b-85bb-ce54bb80b5ef",
         "hashCode": "-601742854",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/docker/docker数据迁移.md",
-        "msg": "docker数据迁移.md文章不存在，进行添加"
+        "msg": "docker数据迁移.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "docker基本命令.md",
@@ -13,7 +13,7 @@
         "haloId": "9b0a861f-057a-44f8-9ad5-93a9793b242d",
         "hashCode": "-721403333",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/docker/docker基本命令.md",
-        "msg": "docker基本命令.md文章不存在，进行添加"
+        "msg": "docker基本命令.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "etcd.md",
@@ -21,7 +21,7 @@
         "haloId": "40afa9f0-fac8-45c7-87f9-e738474e3ddd",
         "hashCode": "-99614830",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/etcd/etcd.md",
-        "msg": "etcd.md文章不存在，进行添加"
+        "msg": "etcd.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "基于docker-compose一键部署方舟生存进化.md",
@@ -29,7 +29,7 @@
         "haloId": "d347f4c4-006e-45e8-a72c-f941a21b8bba",
         "hashCode": "102456713",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/ark/基于docker-compose一键部署方舟生存进化.md",
-        "msg": "基于docker-compose一键部署方舟生存进化.md文章不存在，进行添加"
+        "msg": "基于docker-compose一键部署方舟生存进化.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "基于codeup的ark方舟自动化运维.md",
@@ -37,7 +37,7 @@
         "haloId": "71e8cb96-04bf-480a-b8b1-623fe79fd887",
         "hashCode": "1515912498",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/ark/基于codeup的ark方舟自动化运维.md",
-        "msg": "基于codeup的ark方舟自动化运维.md文章不存在，进行添加"
+        "msg": "基于codeup的ark方舟自动化运维.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "coredns使用教程.md",
@@ -45,7 +45,7 @@
         "haloId": "1b7c173d-bfac-4602-8227-fb4ca47fa949",
         "hashCode": "-1369396893",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/coredns/coredns使用教程.md",
-        "msg": "coredns使用教程.md文章不存在，进行添加"
+        "msg": "coredns使用教程.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "免费frp网络穿透服务开启公测.md",
@@ -53,7 +53,7 @@
         "haloId": "765e1775-c400-4ba7-951a-4e0fbc78b846",
         "hashCode": "-25911079",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/frp/免费frp网络穿透服务开启公测.md",
-        "msg": "免费frp网络穿透服务开启公测.md文章不存在，进行添加"
+        "msg": "免费frp网络穿透服务开启公测.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "linux防火墙.md",
@@ -61,7 +61,7 @@
         "haloId": "850d43cf-993c-4391-bcd2-999bf80d1865",
         "hashCode": "816796192",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/linux/linux防火墙.md",
-        "msg": "linux防火墙.md文章不存在，进行添加"
+        "msg": "linux防火墙.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "安装和配置smb.md",
@@ -69,7 +69,7 @@
         "haloId": "85fa141d-29b0-419a-999a-5ccadf2d7bd0",
         "hashCode": "-1737872649",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/linux/安装和配置smb.md",
-        "msg": "安装和配置smb.md文章不存在，进行添加"
+        "msg": "安装和配置smb.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "ubuntu系统常用操作.md",
@@ -77,7 +77,7 @@
         "haloId": "bd063581-1af0-4d3d-85fe-75ce084d3a7c",
         "hashCode": "-938815454",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/linux/ubuntu系统常用操作.md",
-        "msg": "ubuntu系统常用操作.md文章不存在，进行添加"
+        "msg": "ubuntu系统常用操作.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "镜像源.md",
@@ -85,7 +85,7 @@
         "haloId": "a65e7471-49d7-464e-acfd-754d944aeb71",
         "hashCode": "1357776097",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/linux/镜像源.md",
-        "msg": "镜像源.md文章不存在，进行添加"
+        "msg": "镜像源.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "linux磁盘格式化ntfs.md",
@@ -93,7 +93,7 @@
         "haloId": "8c9d6882-9fd1-4e3a-9aae-e2b3acb1fed6",
         "hashCode": "33037667",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/linux/linux磁盘格式化ntfs.md",
-        "msg": "linux磁盘格式化ntfs.md文章不存在，进行添加"
+        "msg": "linux磁盘格式化ntfs.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "mysqldump使用教程.md",
@@ -101,7 +101,7 @@
         "haloId": "74f1d09a-08b3-4e8b-aab9-9b01538c350b",
         "hashCode": "-1732146977",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/mysql/mysqldump使用教程.md",
-        "msg": "mysqldump使用教程.md文章不存在，进行添加"
+        "msg": "mysqldump使用教程.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "mysql命令.md",
@@ -109,7 +109,7 @@
         "haloId": "41c8bcf3-54df-454e-ad1b-aa533899145b",
         "hashCode": "716444871",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/mysql/mysql命令.md",
-        "msg": "mysql命令.md文章不存在，进行添加"
+        "msg": "mysql命令.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "nacos公益服务.md",
@@ -117,7 +117,7 @@
         "haloId": "335cc4cb-9806-415f-bf0c-534b85c1d2ab",
         "hashCode": "-608896810",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/nacos/nacos公益服务.md",
-        "msg": "nacos公益服务.md文章不存在，进行添加"
+        "msg": "nacos公益服务.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "常用dns.md",
@@ -125,7 +125,7 @@
         "haloId": "b6eef04e-626f-4b53-8eca-a0c7eefae7a6",
         "hashCode": "-640661781",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/network/常用dns.md",
-        "msg": "常用dns.md文章不存在，进行添加"
+        "msg": "常用dns.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "speedtest测速命令.md",
@@ -133,7 +133,7 @@
         "haloId": "ac8b5edc-8ab1-4fa3-a247-7e551188077b",
         "hashCode": "2038371118",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/network/speedtest测速命令.md",
-        "msg": "speedtest测速命令.md文章不存在，进行添加"
+        "msg": "speedtest测速命令.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "frp.md",
@@ -141,7 +141,7 @@
         "haloId": "62e8549f-fa0a-4799-8588-370a56c00a01",
         "hashCode": "-1447275842",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/network/frp.md",
-        "msg": "frp.md文章不存在，进行添加"
+        "msg": "frp.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "redsocks透明代理.md",
@@ -149,7 +149,7 @@
         "haloId": "8dd02e07-6cb7-4811-9bee-763a5cae4a0e",
         "hashCode": "-1080407802",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/proxy/redsocks透明代理.md",
-        "msg": "redsocks透明代理.md文章不存在，进行添加"
+        "msg": "redsocks透明代理.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "皓量云擎云主机测评.md",
@@ -157,7 +157,7 @@
         "haloId": "823318cc-2218-406e-a54a-5995369b2d97",
         "hashCode": "1982782761",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/vps/皓量云擎云主机测评.md",
-        "msg": "皓量云擎云主机测评.md文章不存在，进行添加"
+        "msg": "皓量云擎云主机测评.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "git.md",
@@ -165,7 +165,7 @@
         "haloId": "fed9f1ea-fd81-4df3-8f09-652dc1d26bb0",
         "hashCode": "-451492980",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/git/git.md",
-        "msg": "git.md文章不存在，进行添加"
+        "msg": "git.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "ollama-for-rx580显卡部署.md",
@@ -173,15 +173,7 @@
         "haloId": "03c41db0-a5da-41cd-8861-b510938c0c72",
         "hashCode": "1763115187",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/ai/ollama-for-rx580显卡部署.md",
-        "msg": "ollama-for-rx580显卡部署.md文章已存在ollama-for-rx580显卡部署.md;内容一致，跳过更新；标题相同，跳过更新标题"
-    },
-    {
-        "fileName": "我是测试.md",
-        "haloTitle": "我是测试",
-        "haloId": "68b64c05-c222-4589-a8e5-67137a081b2f",
-        "hashCode": "131580498",
-        "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/ai/我是测试.md",
-        "msg": "我是测试.md文章已存在我是测试.md;内容一致，跳过更新；标题相同，跳过更新标题"
+        "msg": "ollama-for-rx580显卡部署.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "k8s安装.md",
@@ -189,7 +181,7 @@
         "haloId": "924ef25a-fb79-47c0-a6e5-0e21d017c0a8",
         "hashCode": "573681800",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/k8s/k8s安装.md",
-        "msg": "k8s安装.md文章不存在，进行添加"
+        "msg": "k8s安装.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "microk8s安装和配置.md",
@@ -197,7 +189,7 @@
         "haloId": "3b5d8f27-3054-41a4-b993-faebd5382980",
         "hashCode": "-142645657",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/microk8s/microk8s安装和配置.md",
-        "msg": "microk8s安装和配置.md文章不存在，进行添加"
+        "msg": "microk8s安装和配置.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "containerd安装.md",
@@ -205,7 +197,7 @@
         "haloId": "59b2a91a-2cb1-4e8b-9d7f-17a8fe0c7425",
         "hashCode": "-1797538346",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/containerd/containerd安装.md",
-        "msg": "containerd安装.md文章不存在，进行添加"
+        "msg": "containerd安装.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "nerdctl工具.md",
@@ -213,7 +205,7 @@
         "haloId": "b07138fb-47f9-4d40-8f8a-c86d207e12f0",
         "hashCode": "1627026929",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/containerd/nerdctl工具.md",
-        "msg": "nerdctl工具.md文章不存在，进行添加"
+        "msg": "nerdctl工具.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "k3s安装和配置.md",
@@ -221,7 +213,7 @@
         "haloId": "b190b2b8-5521-4708-a690-41c4ebdf0aab",
         "hashCode": "-1327225505",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/k3s/k3s安装和配置.md",
-        "msg": "k3s安装和配置.md文章不存在，进行添加"
+        "msg": "k3s安装和配置.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "x-ui安装教程.md",
@@ -229,7 +221,7 @@
         "haloId": "e26637b1-a4a7-4beb-9c0a-186b3d844320",
         "hashCode": "617453796",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/x-ui/x-ui安装教程.md",
-        "msg": "x-ui安装教程.md文章不存在，进行添加"
+        "msg": "x-ui安装教程.md文章已存在;内容不一致，进行更新内容；标题相同，跳过更新标题"
     },
     {
         "fileName": "x-ui-for-docker.md",
@@ -237,7 +229,7 @@
         "haloId": "b1363daf-a2bc-45b9-a841-b32fc010afb5",
         "hashCode": "-2122520665",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/x-ui/x-ui-for-docker.md",
-        "msg": "x-ui-for-docker.md文章不存在，进行添加"
+        "msg": "x-ui-for-docker.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "简单chart仓库搭建.md",
@@ -245,6 +237,6 @@
         "haloId": "801ed7fe-7f41-473e-a36b-d3157abd62e7",
         "hashCode": "193724170",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/helm&chart/简单chart仓库搭建.md",
-        "msg": "简单chart仓库搭建.md文章不存在，进行添加"
+        "msg": "简单chart仓库搭建.md文章已存在;内容不一致，进行更新内容；标题相同，跳过更新标题"
     }
 ]
