@@ -59,10 +59,10 @@ public class ExecHalo {
                     String fileContent = FileUtil.readString(new File(fileIndex.getFilePath()), StandardCharsets.UTF_8);
                     // 比较内容是否相同
                     if (fileContent.equals(raw)) {
-                        msg = msg + fileIndex.getName() + ";内容一致，跳过更新";
+                        msg = msg + ";内容一致，跳过更新";
                         System.out.println(msg);
                     } else {
-                        msg = msg + fileIndex.getName() + ";内容不一致，进行更新内容";
+                        msg = msg + ";内容不一致，进行更新内容";
                         System.out.println(msg);
                         // 不同则进行更新
                         HaloUtils.update(id, fileContent);
