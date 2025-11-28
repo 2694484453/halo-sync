@@ -8,6 +8,7 @@ import cn.hutool.json.JSONUtil;
 import java.io.File;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
@@ -31,9 +32,11 @@ public class ExecHalo {
 
         // 载入data.json
         JSONArray jsonArray = JSONUtil.parseArray(FileUtil.readString(new File(dataFilePath), StandardCharsets.UTF_8));
-        List<DataIndex> dataIndexList = JSONUtil.toList(jsonArray, DataIndex.class);
-        Map<String, DataIndex> dataIndexMap = dataIndexList.stream().collect(Collectors.toMap(DataIndex::getHashCode, dataIndex -> dataIndex));
-
+        Map<String, DataIndex> dataIndexMap = new HashMap<>();
+        if (ObjectUtil.isNotEmpty(jsonArray)) {
+            List<DataIndex> dataIndexList = JSONUtil.toList(jsonArray, DataIndex.class);
+            dataIndexMap = dataIndexList.stream().collect(Collectors.toMap(DataIndex::getHashCode, dataIndex -> dataIndex));
+        }
         // 遍历文件
         for (FileIndex fileIndex : files) {
             String msg = "";

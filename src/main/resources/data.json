@@ -221,7 +221,7 @@
         "haloId": "e26637b1-a4a7-4beb-9c0a-186b3d844320",
         "hashCode": "617453796",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/x-ui/x-ui安装教程.md",
-        "msg": "x-ui安装教程.md文章已存在;内容不一致，进行更新内容；标题相同，跳过更新标题"
+        "msg": "x-ui安装教程.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
         "fileName": "x-ui-for-docker.md",
@@ -237,6 +237,6 @@
         "haloId": "801ed7fe-7f41-473e-a36b-d3157abd62e7",
         "hashCode": "193724170",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/helm&chart/简单chart仓库搭建.md",
-        "msg": "简单chart仓库搭建.md文章已存在;内容不一致，进行更新内容；标题相同，跳过更新标题"
+        "msg": "简单chart仓库搭建.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     }
 ]
