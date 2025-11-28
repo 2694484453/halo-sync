@@ -16,6 +16,14 @@
         "msg": "docker基本命令.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
     },
     {
+        "fileName": "docker镜像加速.md",
+        "haloTitle": "docker镜像加速",
+        "haloId": "741bec02-a474-4fb2-826d-14d694c827a5",
+        "hashCode": "-881174336",
+        "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/docker/docker镜像加速.md",
+        "msg": "docker镜像加速.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
+    },
+    {
         "fileName": "etcd.md",
         "haloTitle": "etcd",
         "haloId": "40afa9f0-fac8-45c7-87f9-e738474e3ddd",
@@ -98,10 +106,10 @@
     {
         "fileName": "mysqldump使用教程.md",
         "haloTitle": "mysqldump使用教程",
-        "haloId": "74f1d09a-08b3-4e8b-aab9-9b01538c350b",
+        "haloId": "91ca2d5f-0126-43bf-a7d3-99571fb1ca65",
         "hashCode": "-1732146977",
         "filePath": "/Volumes/gaopuguang/project/my-gitbook/docs/mysql/mysqldump使用教程.md",
-        "msg": "mysqldump使用教程.md文章已存在;内容一致，跳过更新；标题相同，跳过更新标题"
+        "msg": "mysqldump使用教程.md文章已存在;内容不一致，进行更新内容；标题相同，跳过更新标题"
     },
     {
         "fileName": "mysql命令.md",
