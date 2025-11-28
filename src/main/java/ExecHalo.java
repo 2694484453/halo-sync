@@ -18,7 +18,7 @@ public class ExecHalo {
     private static final String dataFilePath = "/Volumes/gaopuguang/project/halo-sync/src/main/resources/data.json";
 
     /**
-     * 使用前修改haloUtils静态参数
+     * 使用前修改haloUtils静态参数，第一次执行前修改data.json内容为[]，此后不必修改
      * 执行本地文件扫描+更新内容+更新标题+新增+发布
      * @param args args
      */
